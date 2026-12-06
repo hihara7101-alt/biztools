@@ -6,7 +6,7 @@ import ProfitGuide from "./ProfitGuide";
 export const metadata: Metadata = {
   title: "利益計算ツール",
   description:
-    "利益、粗利益、利益率、粗利益率を簡単に計算できる無料ツール。個人事業主、中小企業、フリーランス、ネットショップ運営者向け。",
+    "概算利益、概算利益率、限界利益、限界利益率を簡単に計算できる無料ツール。個人事業主、中小企業、フリーランス、ネットショップ運営者向け。",
 
   alternates: {
     canonical: "/profit-calculator",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "利益計算ツール | BizTools",
     description:
-      "利益、粗利益、利益率、粗利益率を簡単に計算できる無料ビジネスツール。",
+      "概算利益、概算利益率、限界利益、限界利益率を簡単に計算できる無料ビジネスツール。",
     url: "/profit-calculator",
     siteName: "BizTools",
     locale: "ja_JP",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "利益計算ツール | BizTools",
     description:
-      "利益、粗利益、利益率、粗利益率を簡単に計算できる無料ビジネスツール。",
+      "概算利益、概算利益率、限界利益、限界利益率を簡単に計算できる無料ビジネスツール。",
   },
 };
 
@@ -66,7 +66,7 @@ export default function ProfitCalculatorPage() {
             maxWidth: "760px",
           }}
         >
-          利益、粗利益、利益率、粗利益率を数秒で計算できます。
+          概算利益、概算利益率、限界利益、限界利益率を数秒で計算できます。
           起業家、個人事業主、フリーランス、中小企業、
           ネットショップ運営者のための無料ビジネス計算ツールです。
         </p>

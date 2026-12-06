@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   title: "Profit Calculator",
 
   description:
-    "Free Profit Calculator for entrepreneurs and small businesses. Calculate profit, gross margin, net margin, contribution margin and profitability instantly.",
+    "Free Profit Calculator for entrepreneurs and small businesses. Calculate estimated profit, estimated profit margin, contribution margin and contribution margin ratio instantly.",
 
   keywords: [
     "profit calculator",
-    "gross profit calculator",
-    "net profit calculator",
+    "estimated profit calculator",
+    "contribution margin ratio calculator",
     "profit margin calculator",
     "business profit calculator",
     "contribution margin calculator",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Profit Calculator | BizTools",
 
     description:
-      "Calculate profit, gross margin, net margin and contribution margin instantly.",
+      "Calculate estimated profit, estimated profit margin, contribution margin and contribution margin ratio instantly.",
 
     url: "https://uttacca.com/en/profit-calculator",
 
@@ -84,7 +84,7 @@ export default function ProfitCalculatorPage() {
             maxWidth: "760px",
           }}
         >
-          Calculate profit, gross margin, net margin, and contribution margin
+          Calculate estimated profit, estimated profit margin, contribution margin, and contribution margin ratio
           in seconds. Built for entrepreneurs, freelancers, online sellers,
           and small business owners.
         </p>
