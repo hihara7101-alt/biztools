@@ -1,39 +1,41 @@
+
 import type { Metadata } from "next";
 
 import ProfitCalculator from "@/app/(ja)/profit-calculator/ProfitCalculator";
 import ProfitGuide from "@/app/(ja)/profit-calculator/ProfitGuide";
 
 export const metadata: Metadata = {
-  title: "Profit Calculator",
+  title: "Profit Calculator | BizTools",
 
   description:
-    "Free Profit Calculator for entrepreneurs and small businesses. Calculate estimated profit, estimated profit margin, contribution margin and contribution margin ratio instantly.",
+    "Use this free Profit Calculator to calculate estimated profit, profit margin, contribution margin and contribution margin ratio. Ideal for small businesses, freelancers and entrepreneurs.",
 
   keywords: [
     "profit calculator",
-    "estimated profit calculator",
-    "contribution margin ratio calculator",
-    "profit margin calculator",
     "business profit calculator",
+    "estimated profit calculator",
+    "profit margin calculator",
     "contribution margin calculator",
-    "small business calculator",
+    "contribution margin ratio calculator",
+    "small business profit calculator",
+    "freelance profit calculator",
   ],
 
   alternates: {
     canonical: "https://uttacca.com/en/profit-calculator",
 
     languages: {
-  "en-US": "https://uttacca.com/en/profit-calculator",
-  "ja-JP": "https://uttacca.com/profit-calculator",
-  "x-default": "https://uttacca.com/profit-calculator",
-},
+      "en-US": "https://uttacca.com/en/profit-calculator",
+      "ja-JP": "https://uttacca.com/profit-calculator",
+      "x-default": "https://uttacca.com/profit-calculator",
+    },
   },
 
   openGraph: {
     title: "Profit Calculator | BizTools",
 
     description:
-      "Calculate estimated profit, estimated profit margin, contribution margin and contribution margin ratio instantly.",
+      "Calculate estimated profit, profit margin, contribution margin and contribution margin ratio with this free business calculator.",
 
     url: "https://uttacca.com/en/profit-calculator",
 
@@ -50,7 +52,7 @@ export const metadata: Metadata = {
     title: "Profit Calculator | BizTools",
 
     description:
-      "Free business profit calculator for entrepreneurs and small businesses.",
+      "Free online Profit Calculator for small businesses, freelancers and entrepreneurs.",
   },
 };
 
@@ -84,9 +86,10 @@ export default function ProfitCalculatorPage() {
             maxWidth: "760px",
           }}
         >
-          Calculate estimated profit, estimated profit margin, contribution margin, and contribution margin ratio
-          in seconds. Built for entrepreneurs, freelancers, online sellers,
-          and small business owners.
+          Calculate estimated profit, estimated profit margin,
+          contribution margin, and contribution margin ratio
+          in seconds. Built for entrepreneurs, freelancers,
+          online sellers, and small business owners.
         </p>
       </section>
 
