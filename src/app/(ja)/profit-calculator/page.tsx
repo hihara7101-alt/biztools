@@ -5,10 +5,10 @@ import ProfitCalculator from "./ProfitCalculator";
 import ProfitGuide from "./ProfitGuide";
 
 export const metadata: Metadata = {
-  title: "利益計算ツール | BizTools",
+  title: "利益計算ツール",
 
   description:
-    "売上高、変動費、固定費から限界利益、限界利益率、営業利益、営業利益率を簡単に計算できる無料ツールです。個人事業主、中小企業、フリーランス、ネットショップ運営者の利益管理に役立ちます。",
+    "売上高、変動費、固定費から限界利益、限界利益率、概算利益、概算利益率を簡単に計算できる無料ツールです。個人事業主、中小企業、フリーランス、ネットショップ運営者の利益管理に役立ちます。",
 
   alternates: {
     canonical: "/profit-calculator",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "利益計算ツール | BizTools",
+    title: "利益計算ツール",
     description:
       "売上高、変動費、固定費から限界利益と利益率を計算できる無料ビジネスツール。",
     url: "/profit-calculator",
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "利益計算ツール | BizTools",
+    title: "利益計算ツール",
     description:
-      "売上高、変動費、固定費から限界利益、営業利益、利益率を簡単に計算。",
+      "売上高、変動費、固定費から限界利益、概算利益、利益率を簡単に計算。",
   },
 };
 
@@ -69,7 +69,7 @@ export default function ProfitCalculatorPage() {
           }}
         >
           売上高、変動費、固定費から限界利益、
-          限界利益率、営業利益、営業利益率を
+          限界利益率、概算利益、概算利益率を
           簡単に計算できます。
           起業家、個人事業主、フリーランス、
           中小企業、ネットショップ運営者のための
