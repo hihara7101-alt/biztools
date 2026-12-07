@@ -4,7 +4,16 @@ import PricingCalculator from "@/app/(ja)/pricing-calculator/PricingCalculator";
 import PricingGuide from "@/app/(ja)/pricing-calculator/PricingGuide";
 
 export const metadata: Metadata = {
-  title: "Pricing Calculator | BizTools",
+  title: "Pricing Calculator",
+
+  alternates: {
+    canonical: "https://uttacca.com/en/pricing-calculator",
+    languages: {
+      "ja-JP": "https://uttacca.com/pricing-calculator",
+      "en-US": "https://uttacca.com/en/pricing-calculator",
+      "x-default": "https://uttacca.com/pricing-calculator",
+    },
+  },
   description:
     "Calculate the best selling price based on your costs and desired profit margin. Free pricing calculator for entrepreneurs, freelancers and small businesses.",
 };
