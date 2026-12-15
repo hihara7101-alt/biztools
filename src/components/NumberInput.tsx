@@ -2,6 +2,7 @@ import {
   FocusEvent,
   KeyboardEvent,
   RefObject,
+  useId,
   useState,
 } from "react";
 
@@ -14,6 +15,14 @@ type Props = {
   nextRef?: RefObject<HTMLInputElement | null>;
 };
 
+function formatValue(value: number | "") {
+  return value === ""
+    ? ""
+    : value.toLocaleString("en-US", {
+        maximumFractionDigits: 20,
+      });
+}
+
 export default function NumberInput({
   label,
   placeholder,
@@ -22,7 +31,17 @@ export default function NumberInput({
   inputRef,
   nextRef,
 }: Props) {
+  const inputId = useId();
   const [focused, setFocused] = useState(false);
+  const [draft, setDraft] = useState<{
+    text: string;
+    numericValue: number | "";
+  } | null>(null);
+
+  const displayValue =
+    focused && draft !== null && draft.numericValue === value
+      ? draft.text
+      : formatValue(value);
 
   function handleKeyDown(
     e: KeyboardEvent<HTMLInputElement>
@@ -37,11 +56,13 @@ export default function NumberInput({
     e: FocusEvent<HTMLInputElement>
   ) {
     setFocused(true);
+    setDraft(null);
     e.target.select();
   }
 
   function handleBlur() {
     setFocused(false);
+    setDraft(null);
   }
 
   return (
@@ -51,6 +72,7 @@ export default function NumberInput({
       }}
     >
       <label
+        htmlFor={inputId}
         style={{
           display: "block",
           marginBottom: "10px",
@@ -63,31 +85,41 @@ export default function NumberInput({
       </label>
 
       <input
+        id={inputId}
         ref={inputRef}
         type="text"
         inputMode="decimal"
         autoComplete="off"
         spellCheck={false}
         placeholder={placeholder}
-        value={
-          value === ""
-            ? ""
-            : Number(value).toLocaleString("en-US")
-        }
+        value={displayValue}
         onFocus={handleFocus}
         onBlur={handleBlur}
         onKeyDown={handleKeyDown}
         onChange={(e) => {
           const raw = e.target.value.replace(/,/g, "");
 
-          if (raw === "") {
+          if (!/^\d*\.?\d*$/.test(raw)) return;
+
+          if (raw === "" || raw === ".") {
+            setDraft({
+              text: raw,
+              numericValue: "",
+            });
             onChange("");
             return;
           }
 
-          if (!/^\d*\.?\d*$/.test(raw)) return;
+          const numericValue = Number(raw);
 
-          onChange(Number(raw));
+          if (!Number.isFinite(numericValue)) return;
+
+          setDraft({
+            text: raw,
+            numericValue,
+          });
+
+          onChange(numericValue);
         }}
         style={{
           width: "100%",

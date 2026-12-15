@@ -47,7 +47,7 @@ export default function CalculatorCard({
             ? "2px solid #2563EB"
             : "1px solid #E5E7EB",
           borderRadius: "22px",
-          padding: "32px",
+          padding: "clamp(16px, 2.9vw, 32px)",
           height: "100%",
           position: "relative",
           transition: "all .25s ease",
@@ -74,7 +74,7 @@ export default function CalculatorCard({
 
         <div
           style={{
-            fontSize: "54px",
+            fontSize: "clamp(36px, 4.8vw, 54px)",
             marginBottom: "20px",
           }}
         >
@@ -83,7 +83,7 @@ export default function CalculatorCard({
 
         <h3
           style={{
-            fontSize: "28px",
+            fontSize: "clamp(20px, 2.5vw, 28px)",
             fontWeight: 700,
             color: "#111827",
             margin: 0,
@@ -97,7 +97,7 @@ export default function CalculatorCard({
             marginTop: "18px",
             color: "#6B7280",
             lineHeight: 1.8,
-            fontSize: "17px",
+            fontSize: "clamp(15px, 1.5vw, 17px)",
           }}
         >
           {description}
@@ -105,7 +105,7 @@ export default function CalculatorCard({
 
         <div
           style={{
-            marginTop: "28px",
+            marginTop: "clamp(18px, 2.5vw, 28px)",
           }}
         >
           <div
@@ -131,10 +131,10 @@ export default function CalculatorCard({
 
         <div
           style={{
-            marginTop: "34px",
+            marginTop: "clamp(20px, 3vw, 34px)",
             color: "#2563EB",
             fontWeight: 700,
-            fontSize: "17px",
+            fontSize: "clamp(15px, 1.5vw, 17px)",
           }}
         >
           {text.open}

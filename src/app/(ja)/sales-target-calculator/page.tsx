@@ -41,13 +41,13 @@ export default function SalesTargetCalculatorPage() {
       style={{
         maxWidth: 1000,
         margin: "0 auto",
-        padding: "70px 24px",
+        padding: "clamp(24px, 6vw, 70px) clamp(16px, 2vw, 24px)",
       }}
     >
       <section>
         <h1
           style={{
-            fontSize: "54px",
+            fontSize: "clamp(30px, 4.8vw, 54px)",
             fontWeight: 800,
             color: "#111827",
             lineHeight: 1.25,
@@ -59,8 +59,8 @@ export default function SalesTargetCalculatorPage() {
 
         <p
           style={{
-            marginTop: "24px",
-            fontSize: "20px",
+            marginTop: "clamp(16px, 2.2vw, 24px)",
+            fontSize: "clamp(16px, 1.8vw, 20px)",
             lineHeight: 1.8,
             color: "#6B7280",
             maxWidth: "760px",

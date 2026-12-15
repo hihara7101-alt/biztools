@@ -71,7 +71,7 @@ export default function Home() {
       style={{
         maxWidth: "1100px",
         margin: "0 auto",
-        padding: "0 24px 100px",
+        padding: "0 clamp(16px, 2.2vw, 24px) clamp(48px, 9vw, 100px)",
       }}
     >
       <Hero lang="ja" />
@@ -80,12 +80,12 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "40px",
+          marginTop: "clamp(24px, 3.6vw, 40px)",
         }}
       >
         <h2
           style={{
-            fontSize: "40px",
+            fontSize: "clamp(26px, 3.6vw, 40px)",
             fontWeight: 700,
             textAlign: "center",
             color: "#111827",
@@ -102,7 +102,7 @@ export default function Home() {
             marginInline: "auto",
             color: "#6B7280",
             lineHeight: 1.8,
-            fontSize: "18px",
+            fontSize: "clamp(16px, 1.6vw, 18px)",
           }}
         >
           BizToolsは、起業家・フリーランス・中小企業経営者・
@@ -118,7 +118,7 @@ export default function Home() {
             marginInline: "auto",
             color: "#6B7280",
             lineHeight: 1.8,
-            fontSize: "17px",
+            fontSize: "clamp(15px, 1.5vw, 17px)",
           }}
         >
           利益が出ているか、いくらで販売すべきか、
@@ -130,9 +130,9 @@ export default function Home() {
           style={{
             display: "grid",
             gridTemplateColumns:
-              "repeat(auto-fit,minmax(300px,1fr))",
-            gap: "28px",
-            marginTop: "50px",
+              "repeat(auto-fit,minmax(min(100%, 300px), 1fr))",
+            gap: "clamp(14px, 2.5vw, 28px)",
+            marginTop: "clamp(24px, 4.5vw, 50px)",
           }}
         >
           <CalculatorCard
@@ -194,8 +194,8 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "100px",
-          padding: "50px",
+          marginTop: "clamp(48px, 9vw, 100px)",
+          padding: "clamp(20px, 4.5vw, 50px)",
           background: "#F9FAFB",
           border: "1px solid #E5E7EB",
           borderRadius: "24px",
@@ -204,7 +204,7 @@ export default function Home() {
         <h2
           style={{
             margin: 0,
-            fontSize: "36px",
+            fontSize: "clamp(24px, 3.2vw, 36px)",
             fontWeight: 800,
             color: "#111827",
             textAlign: "center",
@@ -218,7 +218,7 @@ export default function Home() {
             marginTop: "20px",
             maxWidth: "780px",
             marginInline: "auto",
-            fontSize: "17px",
+            fontSize: "clamp(15px, 1.5vw, 17px)",
             lineHeight: 1.9,
             color: "#4B5563",
             textAlign: "center",
@@ -233,9 +233,9 @@ export default function Home() {
           style={{
             display: "grid",
             gridTemplateColumns:
-              "repeat(auto-fit,minmax(230px,1fr))",
-            gap: "22px",
-            marginTop: "40px",
+              "repeat(auto-fit,minmax(min(100%, 230px), 1fr))",
+            gap: "clamp(14px, 2vw, 22px)",
+            marginTop: "clamp(24px, 3.6vw, 40px)",
           }}
         >
           {[
@@ -262,13 +262,13 @@ export default function Home() {
                 background: "#FFFFFF",
                 border: "1px solid #E5E7EB",
                 borderRadius: "16px",
-                padding: "26px",
+                padding: "clamp(16px, 2.3vw, 26px)",
               }}
             >
               <h3
                 style={{
                   margin: 0,
-                  fontSize: "20px",
+                  fontSize: "clamp(18px, 1.8vw, 20px)",
                   fontWeight: 700,
                   color: "#111827",
                 }}
@@ -295,12 +295,12 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "100px",
+          marginTop: "clamp(48px, 9vw, 100px)",
         }}
       >
         <h2
           style={{
-            fontSize: "40px",
+            fontSize: "clamp(26px, 3.6vw, 40px)",
             fontWeight: 700,
             textAlign: "center",
             color: "#111827",
@@ -315,7 +315,7 @@ export default function Home() {
             maxWidth: "780px",
             marginInline: "auto",
             textAlign: "center",
-            fontSize: "18px",
+            fontSize: "clamp(16px, 1.6vw, 18px)",
             lineHeight: 1.8,
             color: "#6B7280",
           }}
@@ -327,8 +327,8 @@ export default function Home() {
         <div
           style={{
             display: "grid",
-            gap: "20px",
-            marginTop: "45px",
+            gap: "clamp(12px, 1.8vw, 20px)",
+            marginTop: "clamp(24px, 4vw, 45px)",
           }}
         >
           {[
@@ -365,10 +365,10 @@ export default function Home() {
               key={item.number}
               style={{
                 display: "grid",
-                gridTemplateColumns: "60px 1fr",
-                gap: "22px",
+                gridTemplateColumns: "clamp(52px, 5.5vw, 60px) minmax(0, 1fr)",
+                gap: "clamp(14px, 2vw, 22px)",
                 alignItems: "start",
-                padding: "28px",
+                padding: "clamp(16px, 2.5vw, 28px)",
                 border: "1px solid #E5E7EB",
                 borderRadius: "18px",
                 background: "#FFFFFF",
@@ -385,7 +385,7 @@ export default function Home() {
                   alignItems: "center",
                   justifyContent: "center",
                   fontWeight: 800,
-                  fontSize: "20px",
+                  fontSize: "clamp(18px, 1.8vw, 20px)",
                 }}
               >
                 {item.number}
@@ -395,7 +395,7 @@ export default function Home() {
                 <h3
                   style={{
                     margin: 0,
-                    fontSize: "22px",
+                    fontSize: "clamp(18px, 2vw, 22px)",
                     fontWeight: 700,
                     color: "#111827",
                   }}
@@ -436,12 +436,12 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "100px",
+          marginTop: "clamp(48px, 9vw, 100px)",
         }}
       >
         <h2
           style={{
-            fontSize: "40px",
+            fontSize: "clamp(26px, 3.6vw, 40px)",
             fontWeight: 700,
             textAlign: "center",
             color: "#111827",
@@ -458,7 +458,7 @@ export default function Home() {
             textAlign: "center",
             color: "#6B7280",
             lineHeight: 1.8,
-            fontSize: "18px",
+            fontSize: "clamp(16px, 1.6vw, 18px)",
           }}
         >
           1個3,000円の商品を販売する場合でも、
@@ -467,8 +467,8 @@ export default function Home() {
 
         <div
           style={{
-            marginTop: "40px",
-            padding: "36px",
+            marginTop: "clamp(24px, 3.6vw, 40px)",
+            padding: "clamp(18px, 3.2vw, 36px)",
             border: "1px solid #E5E7EB",
             borderRadius: "20px",
             background: "#F9FAFB",
@@ -477,7 +477,7 @@ export default function Home() {
           <p
             style={{
               margin: 0,
-              fontSize: "17px",
+              fontSize: "clamp(15px, 1.5vw, 17px)",
               lineHeight: 1.9,
               color: "#374151",
             }}
@@ -492,7 +492,7 @@ export default function Home() {
             style={{
               marginTop: "18px",
               marginBottom: 0,
-              fontSize: "17px",
+              fontSize: "clamp(15px, 1.5vw, 17px)",
               lineHeight: 1.9,
               color: "#374151",
             }}
@@ -510,12 +510,12 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "100px",
+          marginTop: "clamp(48px, 9vw, 100px)",
         }}
       >
         <h2
           style={{
-            fontSize: "40px",
+            fontSize: "clamp(26px, 3.6vw, 40px)",
             fontWeight: 700,
             textAlign: "center",
             color: "#111827",
@@ -531,7 +531,7 @@ export default function Home() {
             maxWidth: "760px",
             marginInline: "auto",
             color: "#6B7280",
-            fontSize: "18px",
+            fontSize: "clamp(16px, 1.6vw, 18px)",
             lineHeight: 1.8,
           }}
         >
@@ -541,10 +541,10 @@ export default function Home() {
 
         <div
           style={{
-            marginTop: "40px",
+            marginTop: "clamp(24px, 3.6vw, 40px)",
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-            gap: "24px",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
+            gap: "clamp(14px, 2.2vw, 24px)",
           }}
         >
           {[
@@ -589,7 +589,7 @@ export default function Home() {
               href={guide.href}
               style={{
                 display: "block",
-                padding: "28px",
+                padding: "clamp(16px, 2.5vw, 28px)",
                 border: "1px solid #E5E7EB",
                 borderRadius: "16px",
                 textDecoration: "none",
@@ -611,7 +611,7 @@ export default function Home() {
                 style={{
                   marginTop: "12px",
                   marginBottom: 0,
-                  fontSize: "22px",
+                  fontSize: "clamp(18px, 2vw, 22px)",
                   fontWeight: 700,
                   lineHeight: 1.5,
                 }}
@@ -649,12 +649,12 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "100px",
+          marginTop: "clamp(48px, 9vw, 100px)",
         }}
       >
         <h2
           style={{
-            fontSize: "40px",
+            fontSize: "clamp(26px, 3.6vw, 40px)",
             fontWeight: 700,
             textAlign: "center",
             color: "#111827",
@@ -667,9 +667,9 @@ export default function Home() {
           style={{
             display: "grid",
             gridTemplateColumns:
-              "repeat(auto-fit,minmax(240px,1fr))",
-            gap: "24px",
-            marginTop: "50px",
+              "repeat(auto-fit,minmax(min(100%, 240px), 1fr))",
+            gap: "clamp(14px, 2.2vw, 24px)",
+            marginTop: "clamp(24px, 4.5vw, 50px)",
           }}
         >
           <FeatureCard
@@ -710,12 +710,12 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "100px",
+          marginTop: "clamp(48px, 9vw, 100px)",
         }}
       >
         <h2
           style={{
-            fontSize: "40px",
+            fontSize: "clamp(26px, 3.6vw, 40px)",
             fontWeight: 700,
             textAlign: "center",
             color: "#111827",
@@ -732,7 +732,7 @@ export default function Home() {
             marginInline: "auto",
             color: "#6B7280",
             lineHeight: 1.8,
-            fontSize: "18px",
+            fontSize: "clamp(16px, 1.6vw, 18px)",
           }}
         >
           BizToolsは、ビジネスの数字を自分で確認したい方のために作られています。
@@ -742,9 +742,9 @@ export default function Home() {
           style={{
             display: "grid",
             gridTemplateColumns:
-              "repeat(auto-fit,minmax(250px,1fr))",
-            gap: "24px",
-            marginTop: "50px",
+              "repeat(auto-fit,minmax(min(100%, 250px), 1fr))",
+            gap: "clamp(14px, 2.2vw, 24px)",
+            marginTop: "clamp(24px, 4.5vw, 50px)",
           }}
         >
           <UserCard
@@ -777,16 +777,16 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "110px",
+          marginTop: "clamp(48px, 10vw, 110px)",
           background: "#2563EB",
           borderRadius: "28px",
-          padding: "70px 40px",
+          padding: "clamp(32px, 6vw, 70px) clamp(16px, 3.5vw, 40px)",
           textAlign: "center",
         }}
       >
         <h2
           style={{
-            fontSize: "42px",
+            fontSize: "clamp(28px, 3.8vw, 42px)",
             fontWeight: 800,
             color: "#FFFFFF",
             margin: 0,
@@ -798,7 +798,7 @@ export default function Home() {
         <p
           style={{
             marginTop: "24px",
-            fontSize: "20px",
+            fontSize: "clamp(18px, 1.8vw, 20px)",
             lineHeight: 1.8,
             color: "#DBEAFE",
             maxWidth: "760px",
@@ -814,9 +814,9 @@ export default function Home() {
           style={{
             display: "flex",
             justifyContent: "center",
-            gap: "20px",
+            gap: "clamp(12px, 1.8vw, 20px)",
             flexWrap: "wrap",
-            marginTop: "40px",
+            marginTop: "clamp(24px, 3.6vw, 40px)",
           }}
         >
           <Link
@@ -825,10 +825,10 @@ export default function Home() {
               background: "#FFFFFF",
               color: "#2563EB",
               textDecoration: "none",
-              padding: "16px 34px",
+              padding: "16px clamp(20px, 3vw, 34px)",
               borderRadius: "12px",
               fontWeight: 700,
-              fontSize: "17px",
+              fontSize: "clamp(15px, 1.5vw, 17px)",
             }}
           >
             計算ツール一覧 →
@@ -840,10 +840,10 @@ export default function Home() {
               border: "2px solid rgba(255,255,255,.4)",
               color: "#FFFFFF",
               textDecoration: "none",
-              padding: "16px 34px",
+              padding: "16px clamp(20px, 3vw, 34px)",
               borderRadius: "12px",
               fontWeight: 700,
-              fontSize: "17px",
+              fontSize: "clamp(15px, 1.5vw, 17px)",
             }}
           >
             利益計算ツールを試す
@@ -855,12 +855,12 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "110px",
+          marginTop: "clamp(48px, 10vw, 110px)",
         }}
       >
         <h2
           style={{
-            fontSize: "40px",
+            fontSize: "clamp(26px, 3.6vw, 40px)",
             fontWeight: 700,
             textAlign: "center",
             color: "#111827",
@@ -871,9 +871,9 @@ export default function Home() {
 
         <div
           style={{
-            marginTop: "50px",
+            marginTop: "clamp(24px, 4.5vw, 50px)",
             display: "grid",
-            gap: "24px",
+            gap: "clamp(14px, 2.2vw, 24px)",
           }}
         >
           {[
@@ -909,13 +909,13 @@ export default function Home() {
                 background: "#FFFFFF",
                 border: "1px solid #E5E7EB",
                 borderRadius: "18px",
-                padding: "28px",
+                padding: "clamp(16px, 2.5vw, 28px)",
               }}
             >
               <h3
                 style={{
                   margin: 0,
-                  fontSize: "22px",
+                  fontSize: "clamp(18px, 2vw, 22px)",
                   color: "#111827",
                 }}
               >
@@ -941,14 +941,14 @@ export default function Home() {
 
       <section
         style={{
-          marginTop: "100px",
-          padding: "36px",
+          marginTop: "clamp(48px, 9vw, 100px)",
+          padding: "clamp(18px, 3.2vw, 36px)",
           borderTop: "1px solid #E5E7EB",
         }}
       >
         <h2
           style={{
-            fontSize: "28px",
+            fontSize: "clamp(20px, 2.5vw, 28px)",
             fontWeight: 700,
             color: "#111827",
           }}
@@ -960,7 +960,7 @@ export default function Home() {
           style={{
             marginTop: "18px",
             maxWidth: "850px",
-            fontSize: "17px",
+            fontSize: "clamp(15px, 1.5vw, 17px)",
             lineHeight: 1.9,
             color: "#4B5563",
           }}

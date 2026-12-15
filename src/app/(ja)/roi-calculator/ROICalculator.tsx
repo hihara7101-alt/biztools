@@ -62,7 +62,7 @@ const gridStyle: React.CSSProperties = {
   display: "grid",
   gridTemplateColumns:
     "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
-  gap: "16px",
+  gap: "clamp(12px, 1.5vw, 16px)",
 };
 
 function Section({
@@ -77,8 +77,8 @@ function Section({
   return (
     <section
       style={{
-        marginTop: "26px",
-        padding: "24px",
+        marginTop: "clamp(18px, 2.3vw, 26px)",
+        padding: "clamp(16px, 2.2vw, 24px)",
         background: "#F9FAFB",
         border: "1px solid #E5E7EB",
         borderRadius: "18px",
@@ -129,7 +129,7 @@ function ResultBox({
     <div
       style={{
         minWidth: 0,
-        padding: "20px",
+        padding: "clamp(14px, 1.8vw, 20px)",
         border: "1px solid #E5E7EB",
         borderTop: `4px solid ${accent}`,
         borderRadius: "14px",
@@ -517,7 +517,7 @@ export default function ROICalculator({
         <h2
           style={{
             margin: 0,
-            fontSize: "30px",
+            fontSize: "clamp(23px, 2.7vw, 30px)",
             fontWeight: 800,
             color: "#111827",
           }}
@@ -603,7 +603,7 @@ export default function ROICalculator({
         <p
           style={{
             marginTop: "22px",
-            padding: "18px",
+            padding: "clamp(14px, 1.6vw, 18px)",
             background: "#EFF6FF",
             color: "#1D4ED8",
             borderRadius: "12px",
@@ -619,7 +619,7 @@ export default function ROICalculator({
           role="alert"
           style={{
             marginTop: "22px",
-            padding: "18px",
+            padding: "clamp(14px, 1.6vw, 18px)",
             background: "#FEF2F2",
             color: "#991B1B",
             border: "1px solid #FECACA",
@@ -988,7 +988,7 @@ export default function ROICalculator({
                   <>
                     <h4
                       style={{
-                        marginTop: "26px",
+                        marginTop: "clamp(18px, 2.3vw, 26px)",
                         marginBottom: "16px",
                         color: "#111827",
                         fontSize: "18px",

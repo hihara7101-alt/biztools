@@ -28,7 +28,7 @@ export default function FeatureCard({
           background: "#FFFFFF",
           border: "1px solid #E5E7EB",
           borderRadius: "20px",
-          padding: "28px",
+          padding: "clamp(16px, 2.5vw, 28px)",
           height: "100%",
           transition: "all .25s ease",
           boxShadow: "0 4px 12px rgba(0,0,0,.04)",
@@ -36,7 +36,7 @@ export default function FeatureCard({
       >
         <div
           style={{
-            fontSize: "48px",
+            fontSize: "clamp(34px, 4.3vw, 48px)",
             marginBottom: "18px",
           }}
         >
@@ -45,7 +45,7 @@ export default function FeatureCard({
 
         <h3
           style={{
-            fontSize: "24px",
+            fontSize: "clamp(20px, 2.2vw, 24px)",
             fontWeight: 700,
             color: "#111827",
             margin: 0,
@@ -67,7 +67,7 @@ export default function FeatureCard({
 
         <div
           style={{
-            marginTop: "28px",
+            marginTop: "clamp(18px, 2.5vw, 28px)",
             color: "#2563EB",
             fontWeight: 700,
           }}

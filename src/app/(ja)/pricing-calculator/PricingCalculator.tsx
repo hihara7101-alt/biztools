@@ -41,8 +41,8 @@ function Section({
   return (
     <section
       style={{
-        marginTop: "26px",
-        padding: "24px",
+        marginTop: "clamp(18px, 2.3vw, 26px)",
+        padding: "clamp(16px, 2.2vw, 24px)",
         border: "1px solid #E5E7EB",
         borderRadius: "18px",
         background: "#F9FAFB",
@@ -93,7 +93,7 @@ function ResultBox({
     <div
       style={{
         minWidth: 0,
-        padding: "22px",
+        padding: "clamp(14px, 2vw, 22px)",
         border: "1px solid #E5E7EB",
         borderTop: `4px solid ${accent}`,
         borderRadius: "14px",
@@ -145,7 +145,7 @@ const gridStyle: React.CSSProperties = {
   display: "grid",
   gridTemplateColumns:
     "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
-  gap: "16px",
+  gap: "clamp(12px, 1.5vw, 16px)",
 };
 
 export default function PricingCalculator({
@@ -381,7 +381,7 @@ export default function PricingCalculator({
         <h2
           style={{
             margin: 0,
-            fontSize: "30px",
+            fontSize: "clamp(23px, 2.7vw, 30px)",
             fontWeight: 800,
             color: "#111827",
           }}
@@ -464,7 +464,7 @@ export default function PricingCalculator({
         <p
           style={{
             marginTop: "22px",
-            padding: "18px",
+            padding: "clamp(14px, 1.6vw, 18px)",
             background: "#EFF6FF",
             borderRadius: "12px",
             color: "#1D4ED8",
@@ -480,7 +480,7 @@ export default function PricingCalculator({
           role="alert"
           style={{
             marginTop: "22px",
-            padding: "18px",
+            padding: "clamp(14px, 1.6vw, 18px)",
             background: "#FEF2F2",
             border: "1px solid #FECACA",
             borderRadius: "12px",
