@@ -63,7 +63,7 @@ export default function Hero({
   return (
     <section
       style={{
-        padding: "90px 20px 70px",
+        padding: "clamp(32px, 8vw, 90px) 16px clamp(32px, 6vw, 70px)",
         textAlign: "center",
       }}
     >
@@ -82,7 +82,7 @@ export default function Hero({
             color: "#1D4ED8",
             fontWeight: 700,
             fontSize: "14px",
-            marginBottom: "28px",
+            marginBottom: "clamp(16px, 2.5vw, 28px)",
           }}
         >
           {text.badge}
@@ -90,7 +90,7 @@ export default function Hero({
 
         <h1
           style={{
-            fontSize: "64px",
+            fontSize: "clamp(32px, 5.5vw, 64px)",
             fontWeight: 800,
             color: "#111827",
             lineHeight: 1.1,
@@ -104,9 +104,9 @@ export default function Hero({
 
         <p
           style={{
-            margin: "28px auto 0",
+            margin: "clamp(16px, 2.5vw, 28px) auto 0",
             maxWidth: "760px",
-            fontSize: "22px",
+            fontSize: "clamp(16px, 1.9vw, 22px)",
             color: "#6B7280",
             lineHeight: 1.8,
           }}
@@ -118,8 +118,8 @@ export default function Hero({
           style={{
             display: "flex",
             justifyContent: "center",
-            gap: "18px",
-            marginTop: "42px",
+            gap: "clamp(12px, 1.6vw, 18px)",
+            marginTop: "clamp(24px, 3.7vw, 42px)",
             flexWrap: "wrap",
           }}
         >
@@ -129,7 +129,7 @@ export default function Hero({
               background: "#2563EB",
               color: "#FFFFFF",
               textDecoration: "none",
-              padding: "16px 36px",
+              padding: "16px clamp(20px, 3.2vw, 36px)",
               borderRadius: "12px",
               fontWeight: 700,
               fontSize: "17px",
@@ -145,7 +145,7 @@ export default function Hero({
               border: "1px solid #D1D5DB",
               color: "#111827",
               textDecoration: "none",
-              padding: "16px 36px",
+              padding: "16px clamp(20px, 3.2vw, 36px)",
               borderRadius: "12px",
               fontWeight: 700,
               fontSize: "17px",
@@ -160,10 +160,10 @@ export default function Hero({
             display: "flex",
             justifyContent: "center",
             flexWrap: "wrap",
-            gap: "18px",
-            marginTop: "46px",
+            gap: "clamp(12px, 1.6vw, 18px)",
+            marginTop: "clamp(24px, 4vw, 46px)",
             color: "#4B5563",
-            fontSize: "15px",
+            fontSize: "clamp(14px, 1.3vw, 15px)",
             fontWeight: 600,
           }}
         >

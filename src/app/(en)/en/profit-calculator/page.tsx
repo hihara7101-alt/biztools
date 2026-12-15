@@ -62,13 +62,13 @@ export default function ProfitCalculatorPage() {
       style={{
         maxWidth: 1000,
         margin: "0 auto",
-        padding: "50px 24px 80px",
+        padding: "clamp(24px, 4.5vw, 50px) clamp(16px, 2vw, 24px) clamp(24px, 7vw, 80px)",
       }}
     >
       <section>
         <h1
           style={{
-            fontSize: "54px",
+            fontSize: "clamp(30px, 4.8vw, 54px)",
             fontWeight: 800,
             color: "#111827",
             lineHeight: 1.15,
@@ -79,8 +79,8 @@ export default function ProfitCalculatorPage() {
 
         <p
           style={{
-            marginTop: "24px",
-            fontSize: "20px",
+            marginTop: "clamp(16px, 2.2vw, 24px)",
+            fontSize: "clamp(16px, 1.8vw, 20px)",
             lineHeight: 1.8,
             color: "#6B7280",
             maxWidth: "760px",

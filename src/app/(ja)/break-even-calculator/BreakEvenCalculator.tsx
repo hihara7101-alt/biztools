@@ -47,7 +47,7 @@ function ResultBox({
     <div
       style={{
         minWidth: 0,
-        padding: "24px",
+        padding: "clamp(16px, 2.2vw, 24px)",
         border: "1px solid #E5E7EB",
         borderTop: `4px solid ${accent}`,
         borderRadius: "16px",
@@ -107,8 +107,8 @@ function Section({
   return (
     <section
       style={{
-        marginTop: "30px",
-        padding: "26px",
+        marginTop: "clamp(18px, 2.7vw, 30px)",
+        padding: "clamp(16px, 2.3vw, 26px)",
         border: "1px solid #E5E7EB",
         borderRadius: "18px",
         background: "#F9FAFB",
@@ -148,7 +148,7 @@ const resultGridStyle: React.CSSProperties = {
   display: "grid",
   gridTemplateColumns:
     "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
-  gap: "16px",
+  gap: "clamp(12px, 1.5vw, 16px)",
 };
 
 export default function BreakEvenCalculator({
@@ -382,7 +382,7 @@ export default function BreakEvenCalculator({
         <h2
           style={{
             margin: 0,
-            fontSize: "30px",
+            fontSize: "clamp(23px, 2.7vw, 30px)",
             fontWeight: 800,
             color: "#111827",
           }}
@@ -466,7 +466,7 @@ export default function BreakEvenCalculator({
         <p
           style={{
             marginTop: "22px",
-            padding: "20px",
+            padding: "clamp(14px, 1.8vw, 20px)",
             borderRadius: "12px",
             background: "#EFF6FF",
             color: "#1E40AF",
@@ -482,7 +482,7 @@ export default function BreakEvenCalculator({
           role="alert"
           style={{
             marginTop: "22px",
-            padding: "20px",
+            padding: "clamp(14px, 1.8vw, 20px)",
             borderRadius: "12px",
             background: "#FEF2F2",
             border: "1px solid #FECACA",

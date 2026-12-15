@@ -63,7 +63,7 @@ export default function BreakEvenCalculatorPage() {
       style={{
         maxWidth: "1200px",
         margin: "0 auto",
-        padding: "40px 20px 80px",
+        padding: "clamp(24px, 4vw, 40px) clamp(16px, 2vw, 20px) clamp(24px, 7vw, 80px)",
       }}
     >
       <header
@@ -73,7 +73,7 @@ export default function BreakEvenCalculatorPage() {
       >
         <h1
           style={{
-            fontSize: "42px",
+            fontSize: "clamp(30px, 4vw, 42px)",
             fontWeight: 900,
             lineHeight: 1.2,
             color: "#111827",
@@ -84,8 +84,8 @@ export default function BreakEvenCalculatorPage() {
 
         <p
           style={{
-            marginTop: "20px",
-            fontSize: "20px",
+            marginTop: "clamp(16px, 1.8vw, 20px)",
+            fontSize: "clamp(16px, 1.8vw, 20px)",
             lineHeight: 1.8,
             color: "#4B5563",
             maxWidth: "850px",
@@ -101,7 +101,7 @@ export default function BreakEvenCalculatorPage() {
         <p
           style={{
             marginTop: "16px",
-            fontSize: "17px",
+            fontSize: "clamp(15px, 1.5vw, 17px)",
             lineHeight: 1.8,
             color: "#6B7280",
             maxWidth: "850px",

@@ -225,7 +225,7 @@ export default function ProfitCalculator({
       <div
         style={{
           minWidth: 0,
-          padding: "20px",
+          padding: "clamp(14px, 1.8vw, 20px)",
           background: "#FFFFFF",
           border: "1px solid #E2E8F0",
           borderRadius: "14px",
@@ -314,20 +314,20 @@ export default function ProfitCalculator({
       {!currentReady ? (
         <p
           style={{
-            marginTop: "24px",
+            marginTop: "clamp(16px, 2.2vw, 24px)",
             color: "#64748B",
           }}
         >
           {t.ready}
         </p>
       ) : (
-        <section style={{ marginTop: "32px" }}>
+        <section style={{ marginTop: "clamp(20px, 2.9vw, 32px)" }}>
           <div
             style={{
               display: "grid",
               gridTemplateColumns:
                 "repeat(auto-fit,minmax(min(100%,220px),1fr))",
-              gap: "16px",
+              gap: "clamp(12px, 1.5vw, 16px)",
             }}
           >
             <ResultBox
@@ -368,8 +368,8 @@ export default function ProfitCalculator({
 
       <section
         style={{
-          marginTop: "44px",
-          padding: "28px",
+          marginTop: "clamp(24px, 4vw, 44px)",
+          padding: "clamp(16px, 2.5vw, 28px)",
           border: "1px solid #DBEAFE",
           borderRadius: "18px",
           background: "#F8FAFF",
@@ -377,7 +377,7 @@ export default function ProfitCalculator({
       >
         <h2
           style={{
-            fontSize: "26px",
+            fontSize: "clamp(22px, 2.3vw, 26px)",
             fontWeight: 800,
             marginBottom: "12px",
             color: "#111827",
@@ -435,7 +435,7 @@ export default function ProfitCalculator({
         </button>
 
         {compare && (
-          <div style={{ marginTop: "30px" }}>
+          <div style={{ marginTop: "clamp(18px, 2.7vw, 30px)" }}>
             <h3
               style={{
                 fontSize: "21px",
@@ -497,13 +497,13 @@ export default function ProfitCalculator({
             {!currentReady || !alternativeReady ? (
               <p>{t.missing}</p>
             ) : (
-              <div style={{ marginTop: "28px" }}>
+              <div style={{ marginTop: "clamp(18px, 2.5vw, 28px)" }}>
                 <div
                   style={{
                     display: "grid",
                     gridTemplateColumns:
                       "repeat(auto-fit,minmax(min(100%,220px),1fr))",
-                    gap: "16px",
+                    gap: "clamp(12px, 1.5vw, 16px)",
                   }}
                 >
                   <ResultBox
@@ -532,8 +532,8 @@ export default function ProfitCalculator({
                 <div
                   aria-live="polite"
                   style={{
-                    marginTop: "24px",
-                    padding: "24px",
+                    marginTop: "clamp(16px, 2.2vw, 24px)",
+                    padding: "clamp(16px, 2.2vw, 24px)",
                     background: "#EFF6FF",
                     border: "1px solid #BFDBFE",
                     borderRadius: "14px",
@@ -599,8 +599,8 @@ export default function ProfitCalculator({
 
       <section
         style={{
-          marginTop: "28px",
-          padding: "24px",
+          marginTop: "clamp(18px, 2.5vw, 28px)",
+          padding: "clamp(16px, 2.2vw, 24px)",
           background: "#F8FAFC",
           borderRadius: "14px",
         }}

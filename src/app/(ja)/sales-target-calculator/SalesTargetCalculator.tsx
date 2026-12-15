@@ -24,7 +24,7 @@ const cardGridStyle: React.CSSProperties = {
   display: "grid",
   gridTemplateColumns:
     "repeat(auto-fit, minmax(min(100%, 210px), 1fr))",
-  gap: "16px",
+  gap: "clamp(12px, 1.5vw, 16px)",
   marginTop: "20px",
 };
 
@@ -32,12 +32,12 @@ const inputGridStyle: React.CSSProperties = {
   display: "grid",
   gridTemplateColumns:
     "repeat(auto-fit, minmax(min(100%, 200px), 1fr))",
-  gap: "20px",
+  gap: "clamp(12px, 1.8vw, 20px)",
 };
 
 const panelStyle: React.CSSProperties = {
-  marginTop: "28px",
-  padding: "24px",
+  marginTop: "clamp(18px, 2.5vw, 28px)",
+  padding: "clamp(16px, 2.2vw, 24px)",
   background: "#F9FAFB",
   border: "1px solid #E5E7EB",
   borderRadius: "16px",
@@ -522,7 +522,7 @@ export default function SalesTargetCalculator({
           subtitle={t.sectionSubtitle}
         />
 
-        <div style={{ marginTop: "24px" }}>
+        <div style={{ marginTop: "clamp(16px, 2.2vw, 24px)" }}>
           <h3 style={headingStyle}>
             {t.basicHeading}
           </h3>
@@ -573,7 +573,7 @@ export default function SalesTargetCalculator({
             style={{
               display: "flex",
               justifyContent: "flex-end",
-              marginTop: "24px",
+              marginTop: "clamp(16px, 2.2vw, 24px)",
             }}
           >
             <button
@@ -623,7 +623,7 @@ export default function SalesTargetCalculator({
       )}
 
       {hasInput && (
-        <div style={{ marginTop: "24px" }}>
+        <div style={{ marginTop: "clamp(16px, 2.2vw, 24px)" }}>
           <InsightCard {...insight} />
         </div>
       )}

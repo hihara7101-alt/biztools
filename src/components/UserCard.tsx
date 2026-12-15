@@ -15,13 +15,13 @@ export default function UserCard({
         background: "#FFFFFF",
         border: "1px solid #E5E7EB",
         borderRadius: "20px",
-        padding: "28px",
+        padding: "clamp(16px, 2.5vw, 28px)",
         textAlign: "center",
       }}
     >
       <div
         style={{
-          fontSize: "42px",
+          fontSize: "clamp(28px, 3.8vw, 42px)",
         }}
       >
         {icon}
@@ -30,7 +30,7 @@ export default function UserCard({
       <h3
         style={{
           marginTop: "18px",
-          fontSize: "22px",
+          fontSize: "clamp(18px, 2vw, 22px)",
           color: "#111827",
         }}
       >
